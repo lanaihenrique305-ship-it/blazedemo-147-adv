@@ -1,0 +1,40 @@
+intalação padrão do playwright:
+npm init playwright@latest
+
+nosso projeto utilizará as seguintes abordagens:
+- separação dos cenérios de negócio dos scripts de automação
+- vamos precisar de no minimo 2 arquivos
+---> .pasta future, contém arquivos
+     . feature - funcionalidades e cenérios de negócio / criterio de aceitação / Dados
+---> pasta steps, que contém arquivos
+---> . spec.js - scripts de automação de testes
+intalaçaões adicionais:
+//Instala o pacote que dá suporte ao bdd
+// BDD = desenvolvimento direcionado por comportamento
+npm install -D playwright-bdd
+npm install -D playwright - bdd
+
+feature:
+  scenario: login with success
+  given
+  when
+  then
+
+
+  funcionalidades: login
+   cenario: login com sucesso
+   dado
+   quando
+   entao
+
+   Nomeclatura
+   - BDD behavior Driven development- desenvolvimento direcionado pelo comportamento
+   Abordagem de desenvolvimento, muito valorizada dentro da Agilidade
+   Objetivo é facilitar a comunicação entre os membros do time, áreas e clientes
+
+   - Gherkin: as instruções do BDD são escrita na sintaxe (formato) chamado Gherkin
+
+   -Cucumber: as instruções do BDD escritas na sitaxe (formato) chamado Gherkin
+
+   - Cucumber/Behave/Specflow são exemplos de plugins que fazem a integração entre arquivos.feature
+   com arquivos .spec.js
