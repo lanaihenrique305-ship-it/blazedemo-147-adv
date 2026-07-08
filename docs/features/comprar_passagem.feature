@@ -21,7 +21,7 @@ Funcionalidade: compra de passagem
       E se exibe a mesagem de agredecimento "thank you for your purchasse today!"
       E se contém a informacao "amount" como "555 USD"
 
-      Cenario: Compra com Sucesso DDT
+   Esquema do Cenario: Compra com sucesso DDT  
       Dado que estou no site blazedemo
       Quando seleciona a origem como "Sao paolo
       E seleciono o destino como "London" 

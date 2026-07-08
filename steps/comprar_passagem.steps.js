@@ -1,5 +1,9 @@
 import{ given, When, Then, And} from '@cucumber/cucumber'
-
+import Homepage from '../docs/pages/home.page';
+abrir_site
+//await expect(Homepage.titulo)
+Homepage.Verificar_mensagem_boas_vindas() //indica na literatu
+                                         //rebelde
 
 
 Given('que estou no site blazedemo', function () {
